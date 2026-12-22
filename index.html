@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Home | Jesan's Cake Shop</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="index">
+    <header>
+      <nav>
+        <a href="index.html">Home</a><a href="about.html">About</a
+        ><a href="menu.html">Shop</a>
+      </nav>
+      <a class="logo" href="index.html">Jesan’s<small>Cake Shop</small></a>
+      <nav>
+        <a href="contact.html">Contact</a
+        ><a href="cart.html">Cart (<span id="count">0</span>)</a>
+      </nav>
+    </header>
+    <main>
+      <section class="banner">
+        <div>
+          <h1>Cakes for every celebration in Kuleshwor</h1>
+          <a class="btn" href="menu.html">Order a cake</a>
+        </div>
+      </section>
+      <section class="tiles">
+        <a class="tile" href="menu.html" style="background-image: url(images/velvet.jpg)"
+          ><span>Whole cakes</span></a
+        ><a
+          class="tile"
+          href="cake.html?id=theme"
+          style="background-image: url(images/fruit.jpg)"
+          ><span>Theme cakes</span></a
+        ><a
+          class="tile"
+          href="cake.html?id=cups"
+          style="background-image: url(images/cups.jpg)"
+          ><span>Dessert cups</span></a
+        ><a
+          class="tile"
+          href="cake.html?id=pastry"
+          style="background-image: url(images/pastry.jpg)"
+          ><span>Bakery</span></a
+        >
+      </section>
+      <h2>Favourites from our counter</h2>
+      <div id="grid" class="grid" data-limit="4"></div>
+      <section class="split">
+        <img src="images/rose.jpg" alt="Two-tier rose cake" />
+        <div>
+          <h2>Your name on your cake</h2>
+          <p>
+            Birthday, Mother’s Day or New Year: choose a cake, type your message and pick
+            the date.
+          </p>
+          <a class="btn" href="menu.html">See all cakes</a>
+        </div>
+      </section>
+      <h2>How to order</h2>
+      <ol class="steps">
+        <li>Choose your cake and size.</li>
+        <li>Add your message and date.</li>
+        <li>Send the order on WhatsApp and wait for the shop to confirm.</li>
+      </ol>
+      <h2>Questions</h2>
+      <details>
+        <summary>Can I write a message on the cake?</summary>
+        <p>Yes, add it on the cake’s page.</p>
+      </details>
+      <details>
+        <summary>Do you deliver?</summary>
+        <p>
+          Choose delivery in your order and the shop will confirm whether your area is
+          covered.
+        </p>
+      </details>
+      <section class="why">
+        <h2>Why order from Jesan’s?</h2>
+        <ul>
+          <li>Your own message on the cake</li>
+          <li>Whole cakes, dessert cups and bakery bites</li>
+          <li>A neighbourhood shop in Kuleshwor</li>
+          <li>Easy ordering on WhatsApp</li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <div><b>Jesan’s Cake Shop</b><br />Kuleshwor, Kathmandu</div>
+      <div>
+        <a href="tel:+9779828492338">982-8492338</a><br /><a
+          href="https://wa.me/9779828492338"
+          >WhatsApp us</a
+        >
+      </div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
