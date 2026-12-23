@@ -193,7 +193,7 @@ if ($("#cart")) {
       `${d.name}, ${d.phone}`,
       `${d.how} on ${d.date} ${d.address}`,
     ].join("\n");
-    window.open("https://wa.me/9779828492338?text=" + encodeURIComponent(text), "_blank");
+    window.open("https://wa.me/9779766003648?text=" + encodeURIComponent(text), "_blank");
   };
   draw();
 }
